@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kopi Senja — Kedai Kopi &amp; Cerita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<button id="backToTop" class="back-to-top" aria-label="Kembali ke atas">↑</button>
+
+<header class="site-header" id="siteHeader">
+  <nav class="navbar">
+    <a href="#beranda" class="logo">
+      <span class="logo-mark">☕</span>
+      <span class="logo-text">Kopi<em>Senja</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#beranda" class="nav-link active" data-nav>Beranda</a></li>
+      <li><a href="#tentang" class="nav-link" data-nav>Tentang</a></li>
+      <li><a href="#produk" class="nav-link" data-nav>Produk</a></li>
+      <li><a href="#galeri" class="nav-link" data-nav>Galeri</a></li>
+      <li><a href="#kontak" class="nav-link" data-nav>Kontak</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- BERANDA -->
+  <section id="beranda" class="hero">
+    <div class="hero-content reveal">
+      <p class="eyebrow">Kedai Kopi · Rangkasbitung</p>
+      <h1 class="hero-title">Setiap sore<br>punya <em>cerita</em>,<br>setiap cangkir<br>punya rasa.</h1>
+      <p class="hero-sub">Kopi Senja menyeduh biji kopi nusantara pilihan, disajikan di ruang yang hangat untuk menemani obrolan panjang dan waktu yang santai.</p>
+      <div class="hero-actions">
+        <a href="#produk" class="btn btn-primary">Lihat Menu</a>
+        <a href="#kontak" class="btn btn-ghost">Kunjungi Kami</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg class="steam-cup" viewBox="0 0 320 340" xmlns="http://www.w3.org/2000/svg">
+        <g class="steam">
+          <path class="steam-path s1" d="M120 40 C 100 20, 140 10, 120 -10" />
+          <path class="steam-path s2" d="M160 50 C 140 30, 180 20, 160 0" />
+          <path class="steam-path s3" d="M200 40 C 180 20, 220 10, 200 -10" />
+        </g>
+        <ellipse cx="160" cy="300" rx="120" ry="14" fill="var(--shadow)"/>
+        <path d="M60 140 h200 l-16 130 a20 20 0 0 1-20 18 H96 a20 20 0 0 1-20-18 Z" fill="var(--cup)"/>
+        <path d="M60 140 h200 l-4 34 H64 Z" fill="var(--cup-rim)"/>
+        <ellipse cx="160" cy="140" rx="100" ry="16" fill="var(--coffee)"/>
+        <path d="M258 158 c40 -6 46 44 6 54 -10 2 -24 0 -30 -4" fill="none" stroke="var(--cup)" stroke-width="14" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <a href="#tentang" class="scroll-cue" aria-label="Gulir ke bawah">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- TENTANG -->
+  <section id="tentang" class="section tentang">
+    <div class="section-inner tentang-grid">
+      <div class="tentang-media reveal">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=900&auto=format&fit=crop" alt="Suasana dalam Kopi Senja" loading="lazy">
+        <div class="tentang-badge">
+          <span class="badge-num">2018</span>
+          <span class="badge-label">Sejak</span>
+        </div>
+      </div>
+      <div class="tentang-text reveal">
+        <p class="eyebrow">Tentang Kami</p>
+        <h2 class="section-title">Dari dapur kecil<br>jadi ruang berkumpul</h2>
+        <p>Kopi Senja bermula dari kebiasaan sederhana: menyeduh kopi sore-sore sambil menunggu langit berganti warna. Dari situ, kami belajar meracik biji Arabika Gayo, Robusta Lampung, dan Kopi Kintamani menjadi secangkir yang punya karakter.</p>
+        <p>Kami percaya kedai kopi bukan cuma tempat minum kopi — tapi tempat orang berhenti sejenak, bicara, dan mengulang cerita. Semua disajikan tangan, tanpa terburu-buru.</p>
+        <div class="tentang-stats">
+          <div class="stat">
+            <span class="stat-num">7+</span>
+            <span class="stat-label">Tahun beroperasi</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">12</span>
+            <span class="stat-label">Varian biji kopi</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Kopi nusantara</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK -->
+  <section id="produk" class="section produk">
+    <div class="section-inner">
+      <p class="eyebrow center">Produk</p>
+      <h2 class="section-title center">Menu Kopi Senja</h2>
+      <p class="section-sub center">Daftar minuman &amp; camilan favorit — harga sudah termasuk pajak.</p>
+
+      <div class="menu-tabs" id="menuTabs">
+        <button class="tab-btn active" data-tab="kopi">Kopi</button>
+        <button class="tab-btn" data-tab="nonkopi">Non-Kopi</button>
+        <button class="tab-btn" data-tab="camilan">Camilan</button>
+      </div>
+
+      <div class="menu-panel active" data-panel="kopi">
+        <div class="menu-item">
+          <div class="menu-info"><h3>Kopi Tubruk Senja</h3><p>Racikan robusta klasik, diseduh kasar ala tubruk.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">18.000</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-info"><h3>Es Kopi Gula Aren</h3><p>Espresso, susu segar, gula aren asli.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">22.000</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-info"><h3>Cappuccino Kintamani</h3><p>Biji Kintamani, foam susu lembut bertekstur.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">25.000</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-info"><h3>Kopi Susu Gayo</h3><p>Arabika Gayo dengan susu kental creamy.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">23.000</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-info"><h3>V60 Single Origin</h3><p>Manual brew, biji pilihan musiman.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">28.000</span>
+        </div>
+      </div>
+
+      <div class="menu-panel" data-panel="nonkopi">
+        <div class="menu-item">
+          <div class="menu-info"><h3>Cokelat Senja</h3><p>Cokelat panas dengan sedikit kayu manis.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">20.000</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-info"><h3>Matcha Latte</h3><p>Bubuk matcha grade A, susu segar.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">24.000</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-info"><h3>Teh Tarik</h3><p>Teh hitam ditarik, creamy dan hangat.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">18.000</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-info"><h3>Lemon Tea Segar</h3><p>Teh dingin dengan perasan lemon asli.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">16.000</span>
+        </div>
+      </div>
+
+      <div class="menu-panel" data-panel="camilan">
+        <div class="menu-item">
+          <div class="menu-info"><h3>Pisang Goreng Karamel</h3><p>Pisang crispy, siraman karamel gula aren.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">17.000</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-info"><h3>Roti Bakar Cokelat Keju</h3><p>Roti panggang, cokelat leleh, keju parut.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">19.000</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-info"><h3>Kentang Goreng Sambal Matah</h3><p>Kentang renyah dengan sambal matah segar.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">21.000</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-info"><h3>Cireng Rujak</h3><p>Cireng crispy, bumbu rujak pedas manis.</p></div>
+          <span class="menu-dots"></span>
+          <span class="menu-price">15.000</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section id="galeri" class="section galeri">
+    <div class="section-inner">
+      <p class="eyebrow center">Galeri</p>
+      <h2 class="section-title center">Momen di Kopi Senja</h2>
+      <p class="section-sub center">Klik gambar untuk melihat lebih besar.</p>
+
+      <div class="gallery-grid">
+        <img class="gallery-img span-2" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" alt="Kopi dituang di meja kayu" loading="lazy">
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=800&auto=format&fit=crop" alt="Biji kopi close up" loading="lazy">
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?q=80&w=800&auto=format&fit=crop" alt="Latte art" loading="lazy">
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=800&auto=format&fit=crop" alt="Suasana kedai kopi" loading="lazy">
+        <img class="gallery-img span-2" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" alt="Meja kedai kopi dari atas" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak" class="section kontak">
+    <div class="section-inner kontak-grid">
+      <div class="kontak-info reveal">
+        <p class="eyebrow">Kontak</p>
+        <h2 class="section-title">Tunggu senja<br>bersama kami</h2>
+        <ul class="info-list">
+          <li>
+            <span class="info-label">Alamat</span>
+            <span class="info-value">Jl. Sudirman No. 12, Rangkasbitung, Banten</span>
+          </li>
+          <li>
+            <span class="info-label">Jam Buka</span>
+            <span class="info-value">Senin–Minggu, 09.00 – 22.00 WIB</span>
+          </li>
+          <li>
+            <span class="info-label">Telepon</span>
+            <span class="info-value">(0252) 123-456</span>
+          </li>
+          <li>
+            <span class="info-label">Email</span>
+            <span class="info-value">halo@kopisenja.id</span>
+          </li>
+        </ul>
+        <div class="map-frame">
+          <iframe
+            src="https://maps.google.com/maps?q=Rangkasbitung%2C%20Banten&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Peta lokasi Kopi Senja"></iframe>
+        </div>
+      </div>
+
+      <form class="kontak-form reveal" id="kontakForm" novalidate>
+        <p class="eyebrow">Kirim Pesan</p>
+        <h2 class="section-title">Ada pertanyaan?</h2>
+
+        <div class="form-field">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" placeholder="Nama lengkap kamu">
+          <span class="field-error" data-error="nama"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="nama@email.com">
+          <span class="field-error" data-error="email"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan atau pertanyaanmu di sini..."></textarea>
+          <span class="field-error" data-error="pesan"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark">☕</span>
+      <span class="logo-text">Kopi<em>Senja</em></span>
+    </div>
+    <p class="footer-note">© <span id="year"></span> Kopi Senja. Diseduh dengan hangat di Rangkasbitung.</p>
+    <div class="footer-social">
+      <a href="#" aria-label="Instagram">IG</a>
+      <a href="#" aria-label="TikTok">TT</a>
+      <a href="#" aria-label="WhatsApp">WA</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">×</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
